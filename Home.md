@@ -1,1 +1,1 @@
-Welcome to the SMA-containerized wiki!
+For instalation instructions see [Installation](Installation)
