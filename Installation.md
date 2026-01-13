@@ -2,7 +2,8 @@
 
 > **Prerequisites**
 >
-> **Docker** (20+ recommended)
+> git  
+> **Docker** (20+ recommended)  
 > **Docker Compose**
 
 ### 1️⃣ Clone the repository
